@@ -1,0 +1,26 @@
+programa teste_lexico
+/* Este eh um comentario
+   de bloco */
+inicio
+  // Variaveis
+  inteiro contador = 10;
+  flutuante pi = 3.14159;
+  flutuante sci = 1.2e-3;
+
+  se (contador >= 10 && pi < 4.0) entao
+    escreva("Teste de string com \"escape\" e \n nova linha");
+    contador = contador + 1;
+  senao
+    escreva("Erro logico");
+  fimse
+
+  enquanto (contador != 0) faca
+    contador = contador - 1;
+  fimenquanto
+
+  // Testando operadores e delimitadores
+  // ! != == <= >= < > + - * / = ; , ( ) { } [ ]
+
+  // Teste de erro
+  @ # $
+fim
